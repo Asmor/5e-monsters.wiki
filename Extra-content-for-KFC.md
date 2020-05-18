@@ -6,7 +6,7 @@
 
 ## Even more content
 
-A stickied post on [my subreddit](https://www.reddit.com/r/asmor/) serves as the place where anyone can submit content they've added for community use. Currently the thread is [here](https://www.reddit.com/r/asmor/comments/9dpyxv/list_of_communityadded_kfc_content/), but reddit archives posts more than 6 months old so that link may be stale. Please ping me if I need to update this link and I haven't.
+A stickied post on [my subreddit](https://www.reddit.com/r/asmor/) serves as the place where anyone can submit content they've added for community use. Currently the thread is [here](https://www.reddit.com/r/asmor/comments/fgcrif/list_of_communityadded_kfc_content_4_thats_100_in/), but reddit archives posts more than 6 months old so that link may be stale. Please ping me if I need to update this link and I haven't.
 
 ## Adding content yourself
 
